@@ -44,7 +44,7 @@
 * See YoY change so that I can isolate anomalies for further research
 
 
-## As a Corporate via Philanthropy Cloud I want to be able to...
+## As a Corporate via Philanthropy Cloud
 
 * As a philanthropy program manager, I want to be able to log which SDG we are tracking in a visible way so that I can track our progress towards our goals
 
